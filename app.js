@@ -89,7 +89,7 @@ const translations = {
     project4_desc: 'Built a travel booking platform using Next.js (frontend) and Laravel (backend REST API). Designed a 17-table relational database schema and 65+ API endpoints supporting bookings, users, and providers. Implemented a Redis + MySQL architecture for real-time GPS tracking.',
     project5_badge: 'Web App',
     project5_title: 'Student Attendance Platform',
-    project5_desc: 'A secure web platform for teachers and administrators to manage student attendance, schedule lectures, and track real-time attendance reports at the University of Khenchela.',
+    project5_desc: 'A comprehensive pedagogical management portal for Abbas Laghrour University of Khenchela, providing dedicated spaces for students, teachers, and administrators to manage timetables, track attendance, view grades, and oversee Master\'s theses.',
 
     // Contact
     contact_label: 'Get In Touch',
@@ -181,7 +181,7 @@ const translations = {
     project4_desc: 'بناء منصة حجز سفر باستخدام Next.js (الواجهة الأمامية) و Laravel (واجهة برمجية خلفية). تصميم مخطط قاعدة بيانات من 17 جدولًا و 65+ نقطة نهاية API تدعم الحجوزات والمستخدمين والمزودين. تطبيق بنية Redis + MySQL لتتبع GPS في الوقت الحقيقي.',
     project5_badge: 'تطبيق ويب',
     project5_title: 'منصة تسجيل حضور الطلاب',
-    project5_desc: 'منصة ويب آمنة للأساتذة والإداريين لإدارة حضور الطلاب، وجدولة المحاضرات، ومتابعة تقارير الحضور في الوقت الفعلي بجامعة خنشلة.',
+    project5_desc: 'منصة شاملة للتسيير البيداغوجي بجامعة عباس لغرور - خنشلة، توفر فضاءات مخصصة للطلبة والأساتذة والإدارة لتنظيم الجداول الزمنية، متابعة الحضور والغياب، الاطلاع على النقاط، وإدارة مذكرات الماستر.',
 
     // Contact
     contact_label: 'تواصل معي',
